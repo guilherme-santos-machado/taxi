@@ -1,0 +1,8 @@
+payment_type_id,payment_type_name,payment_type_pt
+0,Flex Fare trip,Tarifa Flex
+1,Credit card,Cartão de crédito
+2,Cash,Dinheiro
+3,No charge,Sem cobrança
+4,Dispute,Contestada
+5,Unknown,Desconhecido
+6,Voided trip,Anulada

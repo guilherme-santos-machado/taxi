@@ -1,0 +1,8 @@
+ratecode_id,ratecode_name,ratecode_pt
+1,Standard rate,Tarifa padrão
+2,JFK,Aeroporto JFK
+3,Newark,Aeroporto de Newark
+4,Nassau or Westchester,Nassau ou Westchester
+5,Negotiated fare,Tarifa negociada
+6,Group ride,Corrida em grupo
+99,Null/unknown,Desconhecido
