@@ -1,6 +1,6 @@
 # Taxi NYC
 
-Análise das viagens de táxi yellow e green de Nova York (NYC TLC), de 2020-01 a 2026-10.
+Análise das viagens de táxi yellow e green de Nova York (NYC TLC), de 2019-01 a 2026-10 (94 meses de cada serviço).
 
 ## Linguagens
 
@@ -43,7 +43,7 @@ outputs/                   figuras e relatórios gerados (fora do git)
 
 | Relatório | Pergunta | Recorte |
 |---|---|---|
-| `pandemia.qmd` | Como volume, distância, valor e geografia mudaram em cada fase? | `periods.csv`, fases 1 a 4 |
+| `pandemia.qmd` | Como volume, distância, valor e geografia mudaram em cada fase? | `periods.csv`, fases 1 a 4; 2019 como linha de base, mesmo mês do ano |
 | `recente.qmd` | Como está o dado mais recente comparado ao mesmo mês do ano anterior? Qual o efeito do congestion pricing? | últimos 12 meses vs. 12 anteriores, fase 6 |
 | `yellow_vs_green.qmd` | Para a mesma viagem, quanto cada serviço cobra e por quê? | só pares de zona atendidos pelos dois serviços |
 
