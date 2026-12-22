@@ -1,0 +1,7 @@
+period_id,period_name,start_date,end_date,marco
+1,Pré-pandemia,2019-01-01,2020-03-21,Dados de 2020 começam em 01/01; 2019 ainda não está em data/raw
+2,Lockdown,2020-03-22,2020-06-07,NY on PAUSE (22/03/2020) até a fase 1 de reabertura de NYC
+3,Reabertura,2020-06-08,2021-06-14,Fase 1 de NYC (08/06/2020) até o fim da maioria das restrições em NY
+4,Recuperação,2021-06-15,2023-05-11,Fim das restrições até o fim da emergência de saúde pública dos EUA
+5,Pós-pandemia,2023-05-12,2025-01-04,Fim da emergência até o início do congestion pricing
+6,Congestion pricing,2025-01-05,2099-12-31,Cobrança cbd_congestion_fee a partir de 05/01/2025 (dado mais recente)
